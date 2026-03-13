@@ -9,7 +9,7 @@
         android:id="@+id/service_cost"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:text="Service Cost: $50" />
+        android:text="Service Cost: $100" />
 
     <Button
         android:id="@+id/confirm_payment_button"
