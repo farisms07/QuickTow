@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <Button
+        android:id="@+id/request_assistance_button"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Request Assistance" />
+
+    <TextView
+        android:id="@+id/service_status_textview"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:text="Service Status: "
+        android:textSize="18sp" />
+
+    <Button
+        android:id="@+id/pay_now_button"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:text="Pay Now"
+        android:visibility="gone" />
+
+    <Button
+        android:id="@+id/rate_service_button"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:text="Rate Service"
+        android:visibility="gone" />
+
+</LinearLayout>

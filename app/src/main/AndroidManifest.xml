@@ -13,6 +13,7 @@
     <uses-permission android:name="android.permission.RECEIVE_SMS" />
 
     <application
+        android:name=".MyApplication"
         android:allowBackup="true"
         android:dataExtractionRules="@xml/data_extraction_rules"
         android:fullBackupContent="@xml/backup_rules"
@@ -22,7 +23,7 @@
         android:supportsRtl="true"
         android:theme="@style/Theme.QuickTow">
         <activity
-            android:name=".SplashActivity"
+            android:name=".activities.SplashActivity"
             android:exported="true">
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />
@@ -30,43 +31,18 @@
                 <category android:name="android.intent.category.LAUNCHER" />
             </intent-filter>
         </activity>
-        <activity
-            android:name=".ElecResponseViewActivity"
-            android:exported="false">
-
-        </activity>
-        <activity
-            android:name=".ElecResponseActivity"
-            android:exported="false" />
-        <activity
-            android:name=".ElecReqListActivity"
-            android:exported="false" />
-        <activity
-            android:name=".FeedackViewActivity"
-            android:exported="false" />
-        <activity
-            android:name=".ElectRegActivity"
-            android:exported="false" />
-        <activity
-            android:name=".UserFeedbackActivity"
-            android:exported="false" />
-        <activity android:name=".UserReqListActivity" />
-        <activity android:name=".ElectNewReqActivity" />
-        <activity android:name=".ElecDashboardActivity" />
-        <activity android:name=".ElecLoginActivity" />
-        <activity android:name=".UserDashboardActivity" />
-        <activity android:name=".UserRequestActivity" />
-        <activity android:name=".MechanicResponseActivity" />
-        <activity android:name=".AdminActivity" />
-        <activity android:name=".AdminDashboardActivity" />
-        <activity android:name=".UserRegActivity" />
-        <activity android:name=".UserLoginnActivity" />
-        <activity android:name=".MechanicDetailsActivity" />
-        <activity
-            android:name=".MainActivity"
-            android:exported="false">
-
-        </activity>
+        <activity android:name=".activities.LoginActivity" />
+        <activity android:name=".activities.RegisterActivity" />
+        <activity android:name=".activities.HomeActivity" />
+        <activity android:name=".activities.ProviderDashboardActivity" />
+        <activity android:name=".activities.AdminDashboardActivity" />
+        <activity android:name=".activities.UserRequestActivity" />
+        <activity android:name=".activities.RequestDetailsActivity" />
+        <activity android:name=".activities.PaymentActivity" />
+        <activity android:name=".activities.RatingActivity" />
+        <activity android:name=".activities.UserListActivity" />
+        <activity android:name=".activities.ProviderListActivity" />
+        <activity android:name=".activities.ProviderInfoActivity" />
     </application>
 
 </manifest>

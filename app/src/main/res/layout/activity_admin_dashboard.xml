@@ -1,133 +1,26 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
-    xmlns:app="http://schemas.android.com/apk/res-auto"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
     android:orientation="vertical"
-    android:background="#F5F7FA"
-    android:padding="20dp">
+    android:padding="16dp">
 
-    <!-- Header -->
-    <TextView
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        android:text="Admin Dashboard"
-        android:textSize="24sp"
-        android:textStyle="bold"
-        android:textColor="#0D47A1"
-        android:layout_marginBottom="6dp"/>
-
-    <TextView
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        android:text="System management and monitoring"
-        android:textSize="14sp"
-        android:textColor="#666666"
-        android:layout_marginBottom="24dp"/>
-
-    <!-- Feedback Card -->
-    <androidx.cardview.widget.CardView
+    <Button
+        android:id="@+id/view_users_button"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:layout_marginBottom="16dp"
-        android:background="@color/white"
-        app:cardCornerRadius="16dp"
-        app:cardElevation="8dp">
+        android:text="View Users" />
 
-        <LinearLayout
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:orientation="horizontal"
-            android:background="@color/white"
-            android:padding="20dp"
-            android:gravity="center_vertical">
-
-            <TextView
-                android:layout_width="0dp"
-                android:layout_height="wrap_content"
-                android:layout_weight="1"
-                android:text="User Feedback"
-                android:textSize="18sp"
-                android:textStyle="bold"
-                android:textColor="#000000"/>
-
-            <Button
-                android:id="@+id/admingatepassrequestbt"
-                android:layout_width="wrap_content"
-                android:layout_height="40dp"
-                android:text="VIEW"
-                android:textStyle="bold"
-                android:textColor="@color/white"
-                android:backgroundTint="#0D47A1"/>
-        </LinearLayout>
-    </androidx.cardview.widget.CardView>
-
-    <!-- Mechanic Requests Card -->
-    <androidx.cardview.widget.CardView
-        android:layout_height="wrap_content"
-        android:layout_marginBottom="16dp"
-        android:background="@color/white"
-        app:cardCornerRadius="16dp"
-        app:cardElevation="8dp" android:layout_width="match_parent">
-
-        <LinearLayout
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:orientation="horizontal"
-            android:background="@color/white"
-            android:padding="20dp"
-            android:gravity="center_vertical">
-
-            <TextView
-                android:layout_width="0dp"
-                android:layout_height="wrap_content"
-                android:layout_weight="1"
-                android:text="Mechanic Requests"
-                android:textSize="18sp"
-                android:textStyle="bold"
-                android:textColor="#000000"/>
-
-            <Button
-                android:id="@+id/adminalertbt"
-                android:layout_width="wrap_content"
-                android:layout_height="40dp"
-                android:text="OPEN"
-                android:textStyle="bold"
-                android:textColor="@color/white"
-                android:backgroundTint="#FFC107"/>
-        </LinearLayout>
-    </androidx.cardview.widget.CardView>
-
-    <!-- Mechanic Responses Card -->
-    <androidx.cardview.widget.CardView
+    <Button
+        android:id="@+id/view_providers_button"
         android:layout_width="match_parent"
-        android:layout_height="0dp"
-        android:layout_weight="1"
-        android:background="@color/white"
-        app:cardCornerRadius="16dp"
-        app:cardElevation="8dp">
+        android:layout_height="wrap_content"
+        android:text="View Service Providers" />
 
-        <LinearLayout
-            android:layout_width="match_parent"
-            android:layout_height="match_parent"
-            android:orientation="vertical"
-            android:padding="20dp"
-            android:background="@color/white">
-
-            <TextView
-                android:layout_width="wrap_content"
-                android:layout_height="wrap_content"
-                android:text="Mechanic Responses"
-                android:textSize="18sp"
-                android:textStyle="bold"
-                android:textColor="#000000"/>
-
-            <androidx.recyclerview.widget.RecyclerView
-                android:id="@+id/admin_mechanic_responses_recyclerview"
-                android:layout_width="match_parent"
-                android:layout_height="match_parent" />
-
-        </LinearLayout>
-    </androidx.cardview.widget.CardView>
+    <Button
+        android:id="@+id/view_requests_button"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="View Service Requests" />
 
 </LinearLayout>
